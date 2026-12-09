@@ -15,7 +15,10 @@ Exam & Passing Criteria: Every exam subject carries 200 marks (100 Theory + 100 
 
 2yr-General Pathology & Microbiology, General & Dental Pharmacology and Therapeutics, Dental Materials, Pre-Clinical Conservative Dentistry, Pre-Clinical Prosthodontics and Crown & Bridge - Disease mechanisms, drug therapy, and lab-based phantom head clinical simulations. (Training focus).
 
-3yr-General Medicine, General Surgery, Oral Pathology & Oral Microbiology - Systemic health management and entry into supervised clinical patient postings. (Training focus).
+3yr-General Medicine, General Surgery, Oral Pathology & Oral Microbiology - Systemic health management and entry into supervised clinical patient postings. (Training focus). 
+
+
+so this i researched tday and i've got ref books too that i'll confirm and i'll list is directly to the data collection team
 
 4yr-Oral Medicine & Radiology, Paediatric & Preventive Dentistry, Orthodontics & Dentofacial Orthopaedics, Periodontology, Oral & Maxillofacial Surgery, Conservative Dentistry & Endodontics, Prosthodontics and Crown & Bridge, Public Health Dentistry - Comprehensive patient diagnosis, treatment planning, and clinical procedures across all 8 dental specialties. (Training focus).
 
