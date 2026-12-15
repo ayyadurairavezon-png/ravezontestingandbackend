@@ -171,3 +171,38 @@ kgf.care.edu.in
 Internship (6 months): supervised rotations in physical, neurological, paediatric, psychiatric and community settings, with a case log and final evaluation.
 
 Assessment: university theory exams, practical and viva exams, continuous internal assessment, and clinical posting logbooks.
+
+
+
+
+
+
+
+
+
+
+
+MS General Surgery is a 3-year postgraduate course that you take after MBBS and the compulsory internship. DNB General Surgery is a parallel route, also 3 years after MBBS.
+
+Exams to clear
+
+MBBS, including the internship, followed by medical council registration.
+NEET PG for most MD, MS and DNB seats. The minimum qualifying percentile has normally been 50th for General/EWS, 40th for SC/ST/OBC and 45th for General-PwD. Qualifying doesn't guarantee a surgery seat, which depends on your rank, category and quota. doctutorials
+INI-CET instead, if you want AIIMS, JIPMER, PGIMER and similar institutes.
+MS final exams (thesis, theory and practicals) to get the degree.
+
+NExT is meant to replace NEET PG eventually, but NEET PG continues until the NMC notifies a start date. For NEET PG 2027 dates, rely only on natboard.edu.in, because coaching and college sites disagree widely. bajajfinserv
+
+Scope after MS
+
+Practice: You can work as a consultant or senior resident in government or private hospitals, or set up your own practice or nursing home.
+Teaching: You can join a medical college and move up from junior faculty to professor.
+Super-specialisation (MCh or DrNB, usually 3 years, through NEET SS or INI-SS): Options include urology, neurosurgery, plastic surgery, cardiothoracic surgery, paediatric surgery, surgical gastroenterology and surgical oncology.
+Fellowships: Shorter training is available in laparoscopy, bariatrics, breast, colorectal and trauma surgery.
+Abroad: The UK route commonly involves MRCS, and Gulf countries have their own licensing exams. In the US you would generally have to repeat residency after the USMLE.
+
+Job availability
+
+Demand is strongest outside big cities. In March 2023, rural community health centres were short of 4,578 surgeons, or 83.3 percent of the requirement. theprint
+
+That doesn't mean well-paid jobs are easy to get. My general view is that city private practice is competitive, income often builds slowly, and many surgeons add a fellowship or MCh to stand out. District and smaller-town posts are usually easier to find.
